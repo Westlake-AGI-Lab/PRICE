@@ -1,6 +1,14 @@
-<div align="center">
+<h1 align="center">PRICE</h1>
 
-<h2>PRICE: Propagation-Risk-Informed Dynamic Diffusion Caching under Exact Compute Budgets</h2>
+<p align="center">
+  <b>Propagation-Risk-Informed Dynamic Diffusion Caching under Exact Compute Budgets</b>
+</p>
+
+<p align="center">
+  <b>Official PyTorch Implementation</b>
+</p>
+
+<div align="center">
 
 **Zekai Yu**<sup>1,2</sup> &nbsp;&nbsp; **Tong Zhao**<sup>1,3</sup> &nbsp;&nbsp; **Chi Zhang**<sup>1,†</sup>
 
