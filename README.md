@@ -52,7 +52,20 @@ https://github.com/user-attachments/assets/07ebac11-4df4-465f-a95d-51ae36c46403
 
 ## 🚀 Code
 
-Coming soon.
+`price.py` is the method; `run.py` runs it on FLUX.1-dev, Qwen-Image, and Wan2.1 (`--model flux | qwen | wan`).
+
+```bash
+pip install -r requirements.txt
+
+# 1. Calibrate once per model
+wget https://raw.githubusercontent.com/google-research/parti/main/PartiPrompts.tsv
+python run.py calibrate --model flux --prompts PartiPrompts.tsv
+
+# 2. Generate with exactly B full evaluations
+python run.py generate --model flux --budget 9 --prompt "a red panda reading a book"
+```
+
+Omit `--budget` for the 50-step reference. For Wan2.1, pass a text file of video prompts to `--prompts`, one per line.
 
 ## 📄 License
 
