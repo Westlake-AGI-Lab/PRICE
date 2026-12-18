@@ -1,0 +1,29 @@
+# weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.pkl
+*.npz
+
+# datasets
+data/
+dataset/
+datasets/
+
+# outputs / logs
+outputs/
+logs/
+samples/
+wandb/
+*.log
+
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# secrets / local files
+.env
+.DS_Store
