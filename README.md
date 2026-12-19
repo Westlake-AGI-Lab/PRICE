@@ -48,7 +48,7 @@
 
 ## 🎬 Demo
 
-https://github.com/user-attachments/assets/07ebac11-4df4-465f-a95d-51ae36c46403
+https://github.com/user-attachments/assets/c9259698-7fd2-4e9f-adc9-f22dff77f022
 
 ## 🚀 Code
 
