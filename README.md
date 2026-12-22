@@ -16,8 +16,7 @@
 
 <sup>†</sup>Corresponding author
 
-<!-- [![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX) -->
-![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b.svg)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.33015-b31b1b.svg)](https://arxiv.org/abs/2612.33015)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 </div>
@@ -66,6 +65,22 @@ python run.py generate --model flux --budget 9 --prompt "a red panda reading a b
 ```
 
 Omit `--budget` for the 50-step reference. For Wan2.1, pass a text file of video prompts to `--prompts`, one per line.
+
+## 📝 Citation
+
+If you find PRICE useful for your research, please consider citing our paper:
+
+```bibtex
+@misc{yu2026price,
+  title         = {{PRICE}: Propagation-Risk-Informed Dynamic Diffusion Caching under Exact Compute Budgets},
+  author        = {Zekai Yu and Tong Zhao and Chi Zhang},
+  year          = {2026},
+  eprint        = {2612.33015},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.33015}
+}
+```
 
 ## 📄 License
 
